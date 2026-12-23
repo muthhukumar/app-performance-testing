@@ -1,0 +1,14 @@
+# Measurement data from real apps — keep out of git
+perf-data/
+data/
+*.perftrace
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
